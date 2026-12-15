@@ -2,65 +2,42 @@ const site = 'https://advent-of-slop.quesma.com';
 
 const css = `
   nav {
-    position: fixed;
-    top: 0;
-    right: 0;
-    z-index: 2147483647;
     display: flex;
-    max-width: 100vw;
+    align-items: center;
+    font: 600 12px/1.3 "IBM Plex Mono", monospace;
     white-space: nowrap;
-    background: #0f3b2d;
-    font: 700 0.8125rem/1.2 system-ui, sans-serif;
+    position: relative;
   }
-  a,
-  button {
-    flex: none;
-  }
-  a {
-    padding: 0.35rem 0.6rem;
-    color: #f6ecd6;
+  a, button {
+    color: inherit;
     text-decoration: none;
+    padding: 8px;
   }
-  a:hover {
-    text-decoration: underline;
-  }
-  .site {
-    font-weight: 400;
-  }
-  .day {
-    background: #b8232f;
-  }
-  /* Always one row: where the window is too narrow for it, the name is cut short. */
-  .name {
-    flex: 0 1 auto;
-    min-width: 0;
-    overflow: hidden;
-    color: #e2ab2f;
-    text-overflow: ellipsis;
-  }
-  button {
-    border: 0;
-    padding: 0.35rem 0.6rem;
-    background: none;
-    color: #e2ab2f;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-  }
-  button:hover {
-    text-decoration: underline;
-  }
-  .share {
-    background: #e2ab2f;
-    color: #1c1a17;
-  }
+  button { font: inherit; background: none; border: 0; cursor: pointer; }
+  a:hover, button:hover { text-decoration: underline; }
+  .day { background: #c43715; color: white; padding: 3px 6px; margin: 0 3px; }
+  .share { margin-left: 16px; padding: 6px 0 6px 22px; border-left: 1px solid #25211d80; }
+  .share::after { content: ' ↗'; font: bold 16px/1 sans-serif; }
   .menu {
     position: absolute;
-    top: 100%;
+    top: calc(100% + 10px);
     right: 0;
     display: flex;
     flex-direction: column;
-    background: #0f3b2d;
+    background: #f7eedc;
+    border: 1px solid currentColor;
+    padding: 8px;
+    box-shadow: 4px 4px currentColor;
+  }
+  @media(max-width: 650px) {
+    .site { display: none; }
+    nav { font-size: 11px; }
+    .share { margin-left: 2px; padding-left: 10px; }
+    .name { padding: 5px 6px; }
+  }
+  @media(max-width: 360px) {
+    .share::after { display:none; }
+    .day { margin: 0; }
   }
   .menu[hidden] {
     display: none;

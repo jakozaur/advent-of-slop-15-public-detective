@@ -3,11 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My Advent of AI Slop entry</title>
-    <meta name="description" content="Made for Advent of AI Slop, December 2026." />
+    <link rel="icon" href="./atom.svg" />
+    <title>Concrete That Never Went Critical</title>
+    <meta name="description" content="A photographic journey to seven nuclear plants that never entered commercial service, and the future we left behind." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="My Advent of AI Slop entry" />
-    <meta property="og:description" content="Made for Advent of AI Slop, December 2026." />
+    <meta property="og:title" content="Concrete That Never Went Critical" />
+    <meta property="og:description" content="A photographic journey to seven nuclear plants that never entered commercial service, and the future we left behind." />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -15,8 +16,13 @@
     <script type="module" src="./src/main.ts"></script>
   </head>
   <body>
-    <!-- day: the day of December this was made for, 1 to 24. name: the title of that day. -->
-    <advent-badge day="1" name="Living fishtank"></advent-badge>
+    <header>
+      <button id="chapters" aria-haspopup="dialog"><img src="./atom.svg" alt="" />Chapters <i></i></button>
+      <advent-badge day="15" name="Public detective"></advent-badge>
+      <div id="progress"></div>
+    </header>
     <main id="app"></main>
+    <dialog id="contents" aria-label="Chapters"></dialog>
+    <dialog id="photo" aria-label="Photograph"></dialog>
   </body>
 </html>

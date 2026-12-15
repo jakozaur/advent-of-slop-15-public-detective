@@ -1,32 +1,33 @@
-# My Advent of AI Slop entry
+# Concrete That Never Went Critical
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+[Read the story](https://jakozaur.github.io/advent-of-slop-15-public-detective/) · Day 15, Public detective, Advent of AI Slop 2026
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+A scrolling photographic atlas of seven nuclear plants that never entered commercial service, followed by Germany’s phase-out and a look at how construction skills can fade. Shoreham reached criticality in testing. Zimmer later ran on coal.
 
-## Publishing
+## How it was made
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+Codex in T3 Code, using GPT-6.3 Astra, built this static TypeScript and Vite page. Two independent reviewers checked the reporting and visual design in one pass. The main session recorded about 5.18 million tokens by the documentation step, including 5.04 million cached input tokens and 30,000 output tokens. This excludes separate reviewer sessions and image generation.
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+Run `pnpm install` and `pnpm dev` locally. Run `pnpm build` before pushing to main. GitHub Actions publishes the relative-path build to Pages.
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+## Sources
 
-## More
+The cover and imagined comic were made with OpenAI ImageGen. The photographs are from Wikimedia Commons, resized to WebP and displayed with crops under their original licences. The film frames are from John Sutherland Productions for General Electric, via the Prelinger Archives.
 
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
+- **Atomic advertising** · [A is for Atom, GE, 1953](https://archive.org/details/isforAto1953) · [Strauss’s speech and its disputed meaning, NRC](https://www.nrc.gov/education-regulatory-research/history-101/too-cheap-to-meter-a-history-of-the-phrase) · [Broadcasting, 8 August 1955](https://www.worldradiohistory.com/Archive-BC/BC-1955/1955-08-08-BC.pdf#page=83) · [Broadcasting, 28 November 1955](https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1955/1955-11-28-BC.pdf#page=75)
+- **Costs, accidents and climate** · [NRC, Three Mile Island](https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident) · [UNSCEAR, Chernobyl](https://www.unscear.org/unscear/uploads/documents/publications/UNSCEAR_1988_Annex-D.pdf#page=5) · [IEA, Nuclear Power in OECD Countries](https://www.iea.org/files/a1cdc843-5189-4a35-8a06-62da2f823ad0/NuclearPowerintheOECDCountries.pdf#page=151) · [IEA, Nuclear power and avoided emissions](https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/status-of-nuclear-energy/)
+- **German closures** · [Jarvis, Deschenes and Jha, German phase-out study](https://www.nber.org/papers/w26598) · [German phase-out](https://world-nuclear.org/Information-Library/Country-Profiles/Countries-G-N/Germany) · [Isar dismantling permit](https://world-nuclear-news.org/Articles/Permit-issued-for-dismantling-of-Isar-2) · [Gundremmingen demolition](https://www.world-nuclear-news.org/articles/cooling-towers-brought-down-at-german-plant)
+- **Skills and construction** · [France’s Court of Audit, The EPR sector, p. 8](https://www.ccomptes.fr/sites/default/files/2023-10/20200709-summary-EPR-sector.pdf#page=8) · [Flamanville joins the grid](https://www.world-nuclear-news.org/articles/french-epr-starts-supplying-power) · [Coal deliveries to Zimmer, p. 4](https://static1.squarespace.com/static/5fdea9fcb0bc77451632ad52/t/6245cc448f4fb002ad353c4c/1648741445363/CritonCornerJanuary2022%2B%281%29.pdf#page=4) · [IAEA, Nuclear Power Reactors in the World, 2025](https://www-pub.iaea.org/MTCD/publications/PDF/RDS-2-45_web.pdf#page=10)
+- **Kalkar protest** · [Photo by Hans van Dijk / Anefo](https://commons.wikimedia.org/wiki/File:Protest_bij_snelle_kweekreactor_Kalkar_%28_West_Duitsland_%29_toegangshek_naar_Kalka%2C_Bestanddeelnr_931-6041.jpg), CC0
+- **Isar** · [Photo by E.ON Kernkraft GmbH](https://commons.wikimedia.org/wiki/File:Gel%C3%A4nde_des_Kernkraftwerk_Isar_%28KKI%29.jpg), CC BY-SA 3.0
+- **Zwentendorf** · [Station history](https://www.zwentendorf.com/SpecialPages/Gestern) · [Film location](https://zwentendorf.com/SpecialPages/Filmlocation) · [Training centre](https://windows2008.zwentendorf.com/en/training-centre/) · [Photo by C.Stadler/Bwag](https://commons.wikimedia.org/wiki/File:Zwentendorf_-_Kraftwerk_%281%29.JPG), CC BY-SA 4.0
+- **Kalkar** · [IAEA project history](https://www-pub.iaea.org/MTCD/Publications/PDF/te_1691_web.pdf#page=184) · [The Guardian](https://www.theguardian.com/culture/1999/nov/22/artsfeatures) · [SNR-300 timeline](https://en.wikipedia.org/wiki/SNR-300) · [Photo by Koetjuh](https://commons.wikimedia.org/wiki/File:Koeltoren_als_klimwand_in_Wunderland_Kalkar.jpg), Public domain
+- **Żarnowiec** · [Polish government](https://www.gov.pl/web/polski-atom/polska-elektrownia-jadrowa-w-zarnowcu) · [Solar proposal](https://www.strefa.gda.pl/aktualnosci/1468-z-elektrowni-w-zarnowcu-wreszcie-poplynie-prad) · [Photo by Michał Kotas](https://commons.wikimedia.org/wiki/File:Ejz_bloki.jpg), CC BY 2.5
+- **Bataan** · [World Nuclear Association](https://world-nuclear.org/Information-Library/Country-Profiles/Countries-O-S/Philippines) · [Cabinet decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/6393) · [Plant history](https://en.wikipedia.org/wiki/Bataan_Nuclear_Power_Plant) · [Photo by Jiru27](https://commons.wikimedia.org/wiki/File:Bataan_Nuclear_Powerplant.jpg), CC BY-SA 3.0
+- **Bellefonte** · [Project history](https://en.wikipedia.org/wiki/Bellefonte_Nuclear_Plant) · [NRC permit record](https://www.govinfo.gov/content/pkg/FR-2023-10-13/pdf/2023-22628.pdf) · [TVA extension request](https://world-nuclear-news.org/Articles/TVA-requests-extension-to-Bellefonte-1-permit) · [Photo by Tennessee Valley Authority](https://commons.wikimedia.org/wiki/File:Bellefonte_Nuclear_Power_Plant.jpg), Public domain
+- **Zimmer** · [NRC evaluation](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/NUREG0969.xhtml) · [Ohio Supreme Court](https://www.supremecourt.ohio.gov/rod/docs/pdf/0/1993/1993-Ohio-67.pdf) · [Station history](https://en.wikipedia.org/wiki/William_H._Zimmer_Power_Station) · [Photo by Antony-22](https://commons.wikimedia.org/wiki/File:William_H._Zimmer_Power_Station_aerial_2017a.jpg), CC BY-SA 4.0
+- **Shoreham** · [New York State commission](https://www.lipower.org/wp-content/uploads/2023/11/20231117-NYS-Legislative-Commission-Final-Report.pdf#page=27) · [First criticality](https://world-nuclear.org/nuclear-reactor-database/details/SHOREHAM) · [Shoreham history](https://en.wikipedia.org/wiki/Shoreham_Nuclear_Power_Plant) · [Photo by Paul Searing (meta nemegi)](https://commons.wikimedia.org/wiki/File:Shoreham_Nuclear_Power_Plant.jpg), CC BY 2.0
 
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+Country outlines come from [Natural Earth](https://www.naturalearthdata.com/) via [World Atlas](https://github.com/topojson/world-atlas). Plant coordinates use each station’s Wikipedia entry and are plotted with [D3 Geo](https://d3js.org/d3-geo). Local maps load on request from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
-```sh
-pnpm install
-pnpm dev      # http://localhost:5173/
-pnpm build
-```
+Typefaces via Fontsource include [Anton](https://fontsource.org/fonts/anton), [IBM Plex Mono](https://fontsource.org/fonts/ibm-plex-mono) and [Source Serif 4](https://fontsource.org/fonts/source-serif-4).
