@@ -58,20 +58,16 @@ const records = {
   ],
   pyramids: [
     [
+      'Diodorus Siculus, Library of History, 1.63',
+      'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/1C*.html#63',
+    ],
+    [
+      'Zwentendorf, free guided tours',
+      'https://zwentendorf.com/Besichtigungen/Besichtigungen-fur-Einzelpersonen',
+    ],
+    [
       'France’s Court of Audit, The EPR sector, p. 8',
       'https://www.ccomptes.fr/sites/default/files/2023-10/20200709-summary-EPR-sector.pdf#page=8',
-    ],
-    [
-      'Flamanville joins the grid',
-      'https://www.world-nuclear-news.org/articles/french-epr-starts-supplying-power',
-    ],
-    [
-      'Coal deliveries to Zimmer, p. 4',
-      'https://static1.squarespace.com/static/5fdea9fcb0bc77451632ad52/t/6245cc448f4fb002ad353c4c/1648741445363/CritonCornerJanuary2022%2B%281%29.pdf#page=4',
-    ],
-    [
-      'IAEA, Nuclear Power Reactors in the World, 2025',
-      'https://www-pub.iaea.org/MTCD/publications/PDF/RDS-2-45_web.pdf#page=10',
     ],
   ],
 }
@@ -220,12 +216,13 @@ document.querySelector('#app')!.innerHTML = `
 </section>
 <section id="pyramids">
   <div class="prose">${chapter(4)}<h2>Our pyramids.</h2>
-    <p>Stand at the foot of a cooling tower and look up. That improbable curve, repeated across continents, was our answer to the pyramids. We built them often enough to think we would always know how.</p>
-    <p>A drawing can sit in a drawer for thirty years. A team of welders can’t. When the next job never comes, the apprentice learns another trade. The foreman retires. The company that made the valves finds other customers.</p>
-    <p>In France, auditors investigating the long delays at Flamanville 3 found that the industry had underestimated how much technical skill it had lost. Construction began in 2007. The first electricity reached the grid in December 2024.</p>
-    <p>That same year China started building nine reactors. The knowledge hadn’t vanished from the world. It had worn thin in places that stopped using it.</p>
-    <p>Cheap, abundant, low-carbon power would have given us a head start on climate change. Think of the barges bringing coal along the Ohio to Zimmer. Now think of the crews that might have gone straight from finishing one plant to building the next.</p>
-    <blockquote>Technological progress is never guaranteed.</blockquote>
+    <p>When the Greek historian Diodorus visited Egypt, the pyramids were already ancient. He wrote that they looked as though a god had picked them up and set them down in the sand.</p>
+    <p>But where were the ramps for hauling the stones? Some Egyptians told him the ramps were made of salt. They’d let the Nile in to wash them away. Diodorus didn’t believe a word of it.</p>
+    <p>The stones had outlasted the people who could explain how they got there.</p>
+    <p>To me, nuclear fission feels like a gift from God. We found a way to light a city with a little uranium and leave a mountain of coal in the ground.</p>
+    <p>In much of the West, we decided the gift was too dangerous, too expensive. Reactor orders dried up. The people who knew how to build them retired. When France tried to build another at Flamanville, it discovered how much it had forgotten.</p>
+    <p>How long does it take to get from “We won’t build another one” to “We’ve forgotten how”?</p>
+    <blockquote>Technological progress is not given</blockquote>
   </div>
   <div class="shore"></div>
 </section>
